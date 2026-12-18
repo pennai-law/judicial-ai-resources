@@ -108,9 +108,10 @@ class VerifyPortalTests(unittest.TestCase):
         for retired in ("teaching lab", "law lab", "eighteen", "at least five",
                         "prepared with the ai panel", "libre baskerville", "source serif"):
             self.assertNotIn(retired, lowered)
-        self.assertIn("20+ chambers as of September 2026", index)
+        self.assertIn("25+ chambers in five courts as of December 2026", index)
+        self.assertNotIn("20+ chambers", index)
         self.assertIn("reported by <strong>three chambers</strong>", index)
-        self.assertIn("Last updated October 2026", index)
+        self.assertIn("Last updated December 2026", index)
         # Every id is unique, including the marker ids inside the inline diagrams.
         ids = re.findall(r'\sid="([^"]+)"', index)
         self.assertEqual(sorted(ids), sorted(set(ids)))
