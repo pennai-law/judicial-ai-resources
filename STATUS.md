@@ -8,7 +8,7 @@ What the rebuild changed:
 
 - **Look.** Navy frame with a light reading body, Oswald and Source Sans 3 self-hosted, eight deck diagrams inline. The "Slip Opinion" styling and the Google Fonts dependency are gone.
 - **Framing.** A standing resource, not tied to one conference. The "prepared with the AI panel" wording is removed.
-- **Testbed facts.** "20+ chambers as of September 2026"; the invented-quotation failure is "reported by three chambers."
+- **Testbed facts.** "20+ chambers as of September 2026" (updated 2026-12-18 to "25+ chambers in five courts as of December 2026": the Third Circuit, E.D. Pa., D.N.J., the Delaware Court of Chancery, and a Maryland state court. The FJC deck keeps its September figures as presented); the invented-quotation failure is "reported by three chambers."
 - **New content from the deck.** Capability evidence, AI agents, agent product examples, five agent controls, appellate recommendations, AI-detector research, and Penn Carey Law's fall 2026 tools and teaching. New sources are in the Sources tab.
 - **Names.** No judge is named on the site for now, per Polk.
 - **Additions from the faculty AI resources portal (added October 6, 2026).** Prompt injection, training cutoff, what a custom assistant is, connectors and standing permissions, a how-to-ask callout, model and effort settings, two data-handling lines, and a fourth detector study (Karr et al. 2026, on edited and humanized text; figures checked against the paper).
